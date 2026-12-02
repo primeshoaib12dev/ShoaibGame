@@ -1,0 +1,12 @@
+{
+  "appId": "com.shoaib.theftsimulator3d",
+  "appName": "Shoaib Theft Simulator 3D",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#0B0D10"
+  }
+}
